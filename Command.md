@@ -1,3 +1,8 @@
+# 运行项目
+## Python运行
+cd D:\Projects\811lab
+python -m http.server 8080
+
 # Git常用操作
 
 ## 拉取项目
